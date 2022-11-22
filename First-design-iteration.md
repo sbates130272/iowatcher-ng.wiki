@@ -13,13 +13,11 @@
 1.  Spawn [blktrace]{.underline} from shell and pipe output into
     \`iowatcher-ng\`.
 
-2.  [iowatcher-ng]{.underline} will read input from **stdin** into
-    memory following algorithm,[ this
-    hyperlink](https://git.kernel.dk/cgit/blktrace/tree/blktrace_api.h).
-    Given multiple \_\_~blkiotrace~\_\_ blocks like [this other
-    hyperlink](ttps://www.spinics.net/lists/linux-btrace/msg00360.html).
+2.  _iowatcher-ng_ will read input from **stdin** into memory following algorithm, [this hyperlink](https://git.kernel.dk/cgit/blktrace/tree/blktrace_api.h).
+    Given multiple _blkiotrace_ blocks like [this other
+    hyperlink](https://www.spinics.net/lists/linux-btrace/msg00360.html).
 
-3.  Prometheus will connect to [iowatcher-ng]{.underline} http endpoint
+3.  Prometheus will connect to *iowatcher-ng* http endpoint
     and fetch metrics.
 
 4.  Metrics will be like:
