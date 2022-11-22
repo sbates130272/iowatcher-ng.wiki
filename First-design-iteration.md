@@ -31,14 +31,14 @@
 
 ### Limitations
 
-Using this approach reading from [blktrace]{.underline} must be done one
+Using this approach reading from *blktrace* must be done one
 device at a time. In my opinion, iowatcher-ng, in further releases
 should be able to mount DebugFS and handle the block files itself
-without help from blkparse. It can be used with [ioctl]{.underline}.
+without help from blkparse. It can be used with *ioctl*.
 
 ## Proposal
 
-This all can be done in [Golang]{.underline}. Furthermore, overcoming
-the v1 shortcomings can be also be done in Golang thanks to its
+This all can be done in *Golang* Furthermore, overcoming
+the v1 shortcomings can be also be done in *Golang* thanks to its
 excellent C ABI compat, and reusing most of the code since the path is
 **/sys/kernel/debug/\<blkdevice\>/block/\<action~type~\>**.
