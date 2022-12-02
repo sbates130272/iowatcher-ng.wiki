@@ -8,7 +8,7 @@ sudo the following commands:
 
 `dnf install cmake`
 
-`dnf install g++ clang clang-devel llvm`
+`dnf install g++ clang clang-devel llvm llvm-devel`
 
 `dnf install blktrace`
 
