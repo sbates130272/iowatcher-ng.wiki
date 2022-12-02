@@ -10,6 +10,8 @@ sudo the following commands:
 
 `dnf install g++ clang llvm`
 
+`dnf install blktrace`
+
 ## Installing `Rustup`
 
 1. Install `Rustup` as described [here](https://rustup.rs/).
