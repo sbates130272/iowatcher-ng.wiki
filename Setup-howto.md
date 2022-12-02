@@ -8,6 +8,8 @@ sudo the following commands:
 
 `dnf install cmake`
 
+`dnf install g++ clang llvm`
+
 ## Installing `Rustup`
 
 1. Install `Rustup` as described [here](https://rustup.rs/).
